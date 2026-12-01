@@ -1,0 +1,4 @@
+[submodule "themes/minima"]
+	path = themes/minima
+	url = https://github.com/xv1rcn/hexo-theme-minima.git
+	branch = master
